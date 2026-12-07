@@ -63,8 +63,8 @@ h6 {
   overflow: visible;
 }
 
-/* Hide the explorer collapse/expand button */
-.explorer-toggle {
+/* Keep the desktop explorer expanded while preserving the mobile menu button. */
+.explorer-toggle.desktop-explorer {
   display: none !important;
   visibility: hidden !important;
   height: 0 !important;
@@ -72,6 +72,16 @@ h6 {
   margin: 0 !important;
   padding: 0 !important;
   pointer-events: none !important;
+}
+
+@media all and ($mobile) {
+  .page > #quartz-body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .page > #quartz-body .sidebar.left {
+    flex-wrap: wrap;
+  }
 }
 
 /* Increase spacing after last child item in a folder group */
