@@ -1,7 +1,25 @@
 @use "./variables.scss" as *;
+
+@font-face {
+  font-family: "Fleuron";
+  src: url("./static/noto-sans-symbols-2-fleuron.ttf") format("truetype");
+  font-display: swap;
+  unicode-range: U+1F663;
+}
+
 html {
   font-size: 110%;
 }
+
+body {
+  font-family: "Fleuron", var(--bodyFont);
+}
+
+.page :is(h1, h2, h3, h4, h5, h6),
+.explorer .folder-container {
+  font-family: "Fleuron", var(--headerFont);
+}
+
 footer {
   font-size: 0.75rem;
 }

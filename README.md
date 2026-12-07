@@ -13,6 +13,11 @@ Quartz is a set of tools that helps you publish your [digital garden](https://jz
 Keep `published` and `modified` properties in `YYYY-MM-DD` format for Obsidian.
 The local NotePropertyDates transformer displays them as `MM-DD-YYYY` on the site.
 
+## Fleuron font
+
+The site bundles a Noto Sans Symbols 2 subset for the `🙣` character in titles.
+Its license is in `quartz/static/noto-sans-symbols-2-OFL.txt`.
+
 ## Sponsors
 
 <p align="center">
